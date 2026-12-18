@@ -1,0 +1,9 @@
+[submodule "AA203_Optimal_and_Learning_Based_Control"]
+	path = AA203_Optimal_and_Learning_Based_Control
+	url = https://github.com/ricardpaschoeto/AA203_Optimal_and_Learning_Based_Control.git
+[submodule "AA274A_Stanford_Robotics_Homeworks"]
+	path = AA274A_Stanford_Robotics_Homeworks
+	url = https://github.com/ricardpaschoeto/AA274A_Stanford_Robotics_Homeworks.git
+[submodule "Principles-of-Robot-Autonomy-II"]
+	path = Principles-of-Robot-Autonomy-II
+	url = https://github.com/ricardpaschoeto/Principles-of-Robot-Autonomy-II.git
