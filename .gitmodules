@@ -7,3 +7,6 @@
 [submodule "Principles-of-Robot-Autonomy-II"]
 	path = Principles-of-Robot-Autonomy-II
 	url = https://github.com/ricardpaschoeto/Principles-of-Robot-Autonomy-II.git
+[submodule "AA273_State_Estimation_and_Filtering"]
+	path = AA273_State_Estimation_and_Filtering
+	url = https://github.com/ricardpaschoeto/AA273_State_Estimation_and_Filtering.git

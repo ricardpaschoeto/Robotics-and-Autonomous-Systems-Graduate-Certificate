@@ -5,6 +5,7 @@ Coursework, homework solutions, and final projects from my **Stanford Graduate C
 ## Courses
 
 - **AA203 — Optimal and Learning-Based Control**: adaptive control (MRAC), dynamic programming, LQR, Q-learning, trajectory optimization (iLQR, sequential convex programming), Hamilton–Jacobi reachability, and actor–critic methods — including the final project on differentiable MPC and imitation learning for autonomous driving in CARLA.
+- **AA273 — State Estimation and Filtering for Robotic Perception**: Kalman filtering, EKF, UKF, particle filter, and EKF-SLAM — practice homeworks with commented solutions.
 - **AA274A — Principles of Robot Autonomy I**: robot perception, SLAM, motion planning, control, and state estimation — including the final project: an autonomous food-delivery robot with ROS/TurtleBot.
 - **Principles of Robot Autonomy II**: advanced topics in robot autonomy, decision-making under uncertainty, and learning-based planning and control.
 
